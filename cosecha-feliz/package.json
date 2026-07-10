@@ -1,0 +1,19 @@
+{
+  "name": "cosecha-feliz",
+  "version": "0.1.0",
+  "description": "Farm clicker mobile — cosecha manual + auto-cosecha, LATAM/Android",
+  "scripts": {
+    "start": "npx serve .",
+    "cap:sync": "npx cap sync",
+    "cap:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/android": "^7.0.0",
+    "firebase": "^11.0.0",
+    "phaser": "^4.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
